@@ -1,0 +1,45 @@
+/* Plain, readable pages; no fonts, scripts or trackers from elsewhere. */
+:root {
+  color-scheme: light dark;
+  --text: #1f2328;
+  --muted: #59636e;
+  --link: #0b57d0;
+  --line: #d0d7de;
+  --page: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #e6edf3;
+    --muted: #9198a1;
+    --link: #8ab4f8;
+    --line: #3d444d;
+    --page: #0d1117;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 0.25rem; }
+h2 { font-size: 1.2rem; margin: 2rem 0 0.5rem; }
+h3 { font-size: 1.05rem; margin: 1.5rem 0 0.25rem; }
+a { color: var(--link); }
+ul { padding-left: 1.25rem; }
+li { margin: 0.25rem 0; }
+
+.meta, nav, footer { color: var(--muted); font-size: 0.925rem; }
+nav { margin-bottom: 2rem; }
+nav a { margin-right: 1rem; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 3rem 0; }
+footer { margin-top: 3rem; }
